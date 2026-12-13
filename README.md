@@ -1,5 +1,8 @@
 # 👋 Hi there, I'm **Blueblue22**!  
 ![Profile Views](https://komarev.com/ghpvc/?username=Blueblue22&color=blue)  
+
+![blue@blueos:~$ whoami](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2100&pause=1800&color=4493F8&width=560&lines=blue%40blueos%3A~%24+whoami;blue%40blueos%3A~%24+ls+projects%2F;blue%40blueos%3A~%24+cat+interests.md)
+
 ---
 
 ## 🌟 About Me  
