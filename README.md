@@ -8,7 +8,7 @@
 ## 🌟 About Me  
 I'm interested in building reliable and practical LLM-powered systems, with a particular focus on agent engineering and real-world applications.
 
- 🔍 Research & Engineering Interests:  
+ 🔍 **Research & Engineering Interests**:  
 - Retrieval-Augmented Generation (RAG) & Multimodal RAG
 - LLM Agent Design & Orchestration
 - Agent Observability & Evaluation
